@@ -1,0 +1,37 @@
+{
+  "hooks": {
+    "PreInvocation": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"<SKILL_DIR>/scripts/agy_notify.py\" hook pre_invocation"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "ask_user_question|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"<SKILL_DIR>/scripts/agy_notify.py\" hook pre_tool"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"<SKILL_DIR>/scripts/agy_notify.py\" hook stop"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "antigravity-island-notify"
+version = "0.1.0"
+description = "Non-focus-stealing Windows WPF Dynamic Island and cross-device approval hub (HTTP/SSE Console, Feishu WebSocket, Pushcut Pro, Winotify) for Antigravity IDE."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+feishu = ["lark-oapi>=1.3"]
+toast = ["winotify>=1.1"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/LanxiaoWang/antigravity-island-notify"
+Repository = "https://github.com/LanxiaoWang/antigravity-island-notify"
+Issues = "https://github.com/LanxiaoWang/antigravity-island-notify/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

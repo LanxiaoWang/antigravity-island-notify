@@ -1,0 +1,15 @@
+{
+  "app_id": "Google.Antigravity",
+  "enabled": true,
+  "smart_stop_enabled": false,
+  "min_duration_sec": 45,
+  "skip_stop_when_focused": true,
+  "notify_on_question": true,
+  "skip_question_when_focused": false,
+  "notify_on_approval": true,
+  "skip_approval_when_focused": false,
+  "notify_on_error": true,
+  "dedup_window_sec": 20,
+  "ui_mode": "island",
+  "island_direct_submit": "all"
+}
