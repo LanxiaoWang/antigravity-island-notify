@@ -11,6 +11,15 @@ Antigravity Island Notify 会自动捕获 Agent 回合结束、提问、异常�
 - **Pushcut Pro（Apple Watch / iOS）**（`src/agy_notify_core/channels/pushcut.py`）：高优先级 Webhook 推送，支持手表/手机一键后台允许或拒绝（使用单事件/单动作限域 HMAC 签名 `action_token`），并附带可选 SSH 反向隧道守护脚本（`scripts/agy_relay_tunnel.ps1`）。
 - **Windows 原生 Winotify Toast 兜底**（`src/agy_notify_core/channels/toast.py`）：系统级通知搭配 `winmm` 提示音与 `agy-focus://` 协议切回对应会话窗口。
 
+![Antigravity 桌面灵动岛实机渲染：紧凑胶囊、留意级审批（+1 队列）与高危拦截卡片](docs/demo-island.png)
+
+<details>
+<summary>展开查看动态切换演示（GIF）</summary>
+
+![Antigravity 桌面灵动岛动态切换演示](docs/demo-island.gif)
+
+</details>
+
 ---
 
 ## 1. 架构概览

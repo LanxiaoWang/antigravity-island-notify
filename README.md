@@ -11,6 +11,15 @@ Antigravity Island Notify captures agent turn-end events, questions, errors, and
 - **Pushcut Pro (Apple Watch / iOS)** (`src/agy_notify_core/channels/pushcut.py`): Time-sensitive webhook notifications with one-tap background approve/skip actions signed with per-event/per-action HMAC tokens (`action_token`) and an optional SSH reverse relay tunnel (`scripts/agy_relay_tunnel.ps1`).
 - **Windows Winotify Toast Fallback** (`src/agy_notify_core/channels/toast.py`): Native toast notifications with `winmm` audio cues and `agy-focus://` deep-link window restoration.
 
+![Antigravity Dynamic Island — Compact Pill, Warn Approval (+1 Queue), and High-Risk Guard](docs/demo-island.png)
+
+<details>
+<summary>Animated state transition preview (GIF)</summary>
+
+![Antigravity Dynamic Island Animated Demo](docs/demo-island.gif)
+
+</details>
+
 ---
 
 ## 1. Architecture
